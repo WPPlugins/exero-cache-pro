@@ -1,0 +1,20 @@
+.exero-wrap { max-width: 860px; }
+.exero-title { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .02em; }
+.exero-title span { font-size: 14px; font-weight: 500; color: #646970; letter-spacing: 0; }
+.exero-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 6px 22px 18px; margin: 16px 0; }
+.exero-card h2 { font-size: 16px; margin: 16px 0 6px; }
+.exero-muted { color: #646970; }
+.exero-status ul { margin: 8px 0 14px; }
+.exero-status li { margin: 4px 0; }
+.exero-alert { background: #fcf9e8; border-left: 4px solid #dba617; padding: 10px 14px; margin: 16px 0; }
+.exero-toggle { display: flex; gap: 10px; align-items: flex-start; margin: 12px 0; cursor: pointer; }
+.exero-toggle input { margin-top: 2px; }
+.exero-toggle span { display: flex; flex-direction: column; gap: 2px; }
+.exero-toggle small { color: #646970; }
+.exero-modes { display: flex; flex-direction: column; gap: 8px; margin: 10px 0 14px; padding: 12px 14px; background: #f6f7f7; border-radius: 6px; }
+.exero-modes small { color: #646970; }
+.exero-bulk { border-top: 1px solid #f0f0f1; margin-top: 14px; padding-top: 4px; }
+.exero-progress { height: 8px; background: #f0f0f1; border-radius: 4px; overflow: hidden; margin: 10px 0 4px; max-width: 420px; }
+.exero-progress span { display: block; height: 100%; width: 0; background: #2271b1; transition: width .3s; }
+.exero-footer { color: #646970; margin-top: 8px; }
+.exero-title img { width: 30px; height: 30px; }

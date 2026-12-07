@@ -1,0 +1,256 @@
+# Copyright (C) 2026 Exero Estudios
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Exero Cache Pro 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/exero-cache-pro\n"
+"Last-Translator: Exero Estudios\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: exero-cache-pro\n"
+
+msgid "Exero Cache Pro"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Optimize existing images"
+msgstr ""
+
+msgid "Pause"
+msgstr ""
+
+msgid "Processed %1$s of %2$s · saved in this run: %3$s"
+msgstr ""
+
+msgid "Done! All images are optimized."
+msgstr ""
+
+msgid "Stopped because of an error:"
+msgstr ""
+
+msgid "Clear cache"
+msgstr ""
+
+msgid "You do not have permission to do this."
+msgstr ""
+
+msgid "Exero Cache Pro: cache cleared."
+msgstr ""
+
+msgid "IMG, CSS & JS"
+msgstr ""
+
+msgid "The wp-content/cache folder is not writable. Check the permissions of that folder: without them, the cache cannot store anything."
+msgstr ""
+
+msgid "Heads up: %s is also active. Two cache or optimization plugins running together can conflict; it is better to keep only one."
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Page cache:"
+msgstr ""
+
+msgid "off"
+msgstr ""
+
+msgid "on · fast mode"
+msgstr ""
+
+msgid "on · compatible mode"
+msgstr ""
+
+msgid "There is an advanced-cache.php file from another plugin. If you deactivate that plugin and delete the file, Exero Cache Pro switches to fast mode."
+msgstr ""
+
+msgid "Fast mode needs the line define( 'WP_CACHE', true ); in wp-config.php and the wp-content/advanced-cache.php file. Everything still works without them, just a little slower."
+msgstr ""
+
+msgid "Cached pages:"
+msgstr ""
+
+msgid "Minified CSS/JS files:"
+msgstr ""
+
+msgid "Optimized images:"
+msgstr ""
+
+msgid "%1$s (saved: %2$s) · pending: %3$s"
+msgstr ""
+
+msgid "1 · Page cache"
+msgstr ""
+
+msgid "Stores every page already built so the server does not have to generate it again on each visit. It is never used for logged-in users, the cart, the checkout or \"My account\"."
+msgstr ""
+
+msgid "The page cache does not work on multisite networks yet, so it stays off here. Minification and image optimization work normally."
+msgstr ""
+
+msgid "Enable page cache"
+msgstr ""
+
+msgid "Refresh every"
+msgstr ""
+
+msgid "2 hours"
+msgstr ""
+
+msgid "6 hours"
+msgstr ""
+
+msgid "10 hours (recommended)"
+msgstr ""
+
+msgid "12 hours"
+msgstr ""
+
+msgid "24 hours"
+msgstr ""
+
+msgid "2 days"
+msgstr ""
+
+msgid "7 days"
+msgstr ""
+
+msgid "It is also cleared automatically when you edit content, menus, widgets or stock."
+msgstr ""
+
+msgid "With pages stored for more than 10 hours, some forms and buttons from other plugins may stop responding."
+msgstr ""
+
+msgid "Separate cache for mobile devices"
+msgstr ""
+
+msgid "Only if your theme shows different content on phones (most sites do not need it)."
+msgstr ""
+
+msgid "Do not cache these pages"
+msgstr ""
+
+msgid "One per line. Part of the address is enough."
+msgstr ""
+
+msgid "2 · Minify CSS, JS and HTML"
+msgstr ""
+
+msgid "Makes files smaller without combining them or changing their loading order, which is what usually breaks themes. Try it in test mode first: only you see the changes."
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Test mode"
+msgstr ""
+
+msgid "Only logged-in administrators see it. Take your time to check the site."
+msgstr ""
+
+msgid "On for everyone"
+msgstr ""
+
+msgid "Once you have checked that everything looks right."
+msgstr ""
+
+msgid "Minify CSS"
+msgstr ""
+
+msgid "Minify JS (safe mode)"
+msgstr ""
+
+msgid "Removes comments, indentation and empty lines without rewriting the code."
+msgstr ""
+
+msgid "Minify HTML"
+msgstr ""
+
+msgid "Do not minify these files"
+msgstr ""
+
+msgid "One per line: part of the file name or its handle. If something looks wrong, add it here."
+msgstr ""
+
+msgid "3 · Images"
+msgstr ""
+
+msgid "Uses the tools of your own server. No external services, no limits."
+msgstr ""
+
+msgid "Compress images on upload"
+msgstr ""
+
+msgid "JPEG and PNG. Also fixes the orientation of phone photos."
+msgstr ""
+
+msgid "Quality"
+msgstr ""
+
+msgid "82 is a good balance. A lower number means lighter files."
+msgstr ""
+
+msgid "Maximum width"
+msgstr ""
+
+msgid "No limit"
+msgstr ""
+
+msgid "Larger photos are scaled down on upload. For most sites, 1920 px is enough."
+msgstr ""
+
+msgid "Generate new images in WebP"
+msgstr ""
+
+msgid "They are considerably lighter. It only applies to what you upload from now on (WordPress also keeps the original photo)."
+msgstr ""
+
+msgid "This server cannot generate WebP (GD or Imagick support is missing)."
+msgstr ""
+
+msgid "Images that were already uploaded"
+msgstr ""
+
+msgid "They are recompressed one at a time so the server is not overloaded. Image addresses do not change. You can pause and continue another day."
+msgstr ""
+
+msgid "There are no pending images."
+msgstr ""
+
+msgid "4 · Browser"
+msgstr ""
+
+msgid "Browser caching and GZIP compression"
+msgstr ""
+
+msgid "Adds rules to the .htaccess file (they are removed when the plugin is deactivated)."
+msgstr ""
+
+msgid "This server did not accept the rules: the site returned an error when they were tested, so they were removed automatically and everything was left as it was. Saving the settings will try again."
+msgstr ""
+
+msgid "This server does not use .htaccess (Nginx, for example). Browser caching is configured on the server itself."
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+msgid "Exero Cache Pro is professional and 100%% free: no paid versions and no ads. Made by %s."
+msgstr ""
+
+msgid "Exero Cache Pro – IMG, CSS & JS"
+msgstr ""
+
+msgid "Page cache, safe CSS, JS and HTML minification, and image optimization. Simple, professional and 100% free, with no ads."
+msgstr ""
+
+msgid "Exero Estudios"
+msgstr ""
+
+msgid "https://exero.ar"
+msgstr ""
